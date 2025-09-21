@@ -1,0 +1,24 @@
+import '@fontsource/inter'
+import {
+
+} from '@mui/joy'
+import { CssVarsProvider } from '@mui/joy/styles'
+import Sheet from '@mui/joy/Sheet'
+import theme from './theme'
+import NavBar from './navbar'
+
+export default function App() {
+	return (
+		<CssVarsProvider theme={theme}>
+			<Sheet
+				sx={{
+					margin: 0,
+					minHeight: 100vh,
+
+				}}
+			>
+				<NavBar />
+			</Sheet>
+		</CssVarsProvider>
+	)
+}

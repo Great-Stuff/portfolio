@@ -1,0 +1,88 @@
+{
+  "hash": "403db01c",
+  "configHash": "5244f947",
+  "lockfileHash": "a4f9585a",
+  "browserHash": "2d49e183",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "895b3f56",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "549f07d2",
+      "needsInterop": true
+    },
+    "@mui/joy": {
+      "src": "../../node_modules/@mui/joy/index.js",
+      "file": "@mui_joy.js",
+      "fileHash": "d28bc20e",
+      "needsInterop": false
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "e40cabe0",
+      "needsInterop": false
+    },
+    "@mui/joy/styles": {
+      "src": "../../node_modules/@mui/joy/styles/index.js",
+      "file": "@mui_joy_styles.js",
+      "fileHash": "fb8cccf2",
+      "needsInterop": false
+    },
+    "@mui/joy/Sheet": {
+      "src": "../../node_modules/@mui/joy/Sheet/index.js",
+      "file": "@mui_joy_Sheet.js",
+      "fileHash": "ad391085",
+      "needsInterop": false
+    },
+    "@mui/icons-material/DarkMode": {
+      "src": "../../node_modules/@mui/icons-material/esm/DarkMode.js",
+      "file": "@mui_icons-material_DarkMode.js",
+      "fileHash": "bd351a2c",
+      "needsInterop": false
+    },
+    "@mui/icons-material/LightMode": {
+      "src": "../../node_modules/@mui/icons-material/esm/LightMode.js",
+      "file": "@mui_icons-material_LightMode.js",
+      "fileHash": "57360c38",
+      "needsInterop": false
+    },
+    "@mui/icons-material/Instagram": {
+      "src": "../../node_modules/@mui/icons-material/esm/Instagram.js",
+      "file": "@mui_icons-material_Instagram.js",
+      "fileHash": "5873c5f2",
+      "needsInterop": false
+    },
+    "@mui/icons-material/Share": {
+      "src": "../../node_modules/@mui/icons-material/esm/Share.js",
+      "file": "@mui_icons-material_Share.js",
+      "fileHash": "f3892be5",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-VPX6PVK6": {
+      "file": "chunk-VPX6PVK6.js"
+    },
+    "chunk-4J6BLW67": {
+      "file": "chunk-4J6BLW67.js"
+    },
+    "chunk-TCXOHZFE": {
+      "file": "chunk-TCXOHZFE.js"
+    },
+    "chunk-GCMJO5W7": {
+      "file": "chunk-GCMJO5W7.js"
+    },
+    "chunk-M5M7LEPH": {
+      "file": "chunk-M5M7LEPH.js"
+    },
+    "chunk-WYQRYOQT": {
+      "file": "chunk-WYQRYOQT.js"
+    }
+  }
+}
