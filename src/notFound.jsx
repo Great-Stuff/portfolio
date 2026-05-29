@@ -1,9 +1,8 @@
 import '@fontsource/inter'
+import { Typography } from '@mui/joy'
 
 export default function NotFound() {
 	return (
-		<>
-			<h1>404 page not found</h1>
-		</>
+		<Typography level='h1'>Not Found</Typography>
 	)
 }

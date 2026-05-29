@@ -9,6 +9,11 @@ const theme = extendTheme({
           surface: '#ffffff',
           popup: '#f1f3f5',
         },
+        warning: {
+          "300": "#fefefe",
+          "400": "#fefefe",
+          "500": "#fefefe",
+        }
       },
     },
     dark: {
