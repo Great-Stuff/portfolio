@@ -61,7 +61,7 @@ function ImageLoader() {
                 alignItems: "center"
             }}
             >
-                <img style={HOME_IMAGE} src={`src/assets/images/${image}`} />
+                <img style={HOME_IMAGE} src={`/portfolio/images/${image}`} />
             </Box>
         </Sheet>
     )

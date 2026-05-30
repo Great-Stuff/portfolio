@@ -1,9 +1,22 @@
 {
   "images": {
-    "Street": ["DSC_0144.jpg"],
+    "Street": [
+      "DSC_0144.jpg",
+      "DSC04964.jpg",
+      "DSC04971.jpg",
+      "DSC_0002.jpg",
+      "DSC03835.jpg",
+      "DSC03770.jpg"
+    ],
     "Film": [
       "DSC04992.jpg",
-      "DSC_0179-Edit.jpg"
+      "DSC_0179-Edit.jpg",
+      "DSC05006 2.jpg",
+      "DSC_0100.jpg",
+      "DSC_0063.jpg",
+      "DSC04967.jpg",
+      "DSC_0037-Edit.jpg",
+      "DSC_0006.jpg"
     ],
     "Black & White": [
       "DSC_0030.jpg",
@@ -19,18 +32,7 @@
       "DSC_0114-Edit.jpg",
       "DSC_0052.jpg",
       "DSC_0119.jpg",
-      "DSC_0041.jpg",
-      "DSC05006 2.jpg",
-      "DSC_0100.jpg",
-      "DSC_0063.jpg",
-      "DSC04967.jpg",
-      "DSC_0037-Edit.jpg",
-      "DSC_0006.jpg",
-      "DSC04964.jpg",
-      "DSC04971.jpg",
-      "DSC_0002.jpg",
-      "DSC03835.jpg",
-      "DSC03770.jpg"
+      "DSC_0041.jpg"
     ]
   }
 }

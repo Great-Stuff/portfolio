@@ -75,7 +75,7 @@ function SideBar() {
                 <Box sx={{ width: "100%" }} component={DomLink} to="/home">
                     <img
                         width="100%"
-                        src="/src/assets/DJPhtographyLogoBlack.png"
+                        src="/portfolio/images/DJPhtographyLogoBlack.png"
                         alt="Logo"
                         style={{ filter: "none" }}
                     />

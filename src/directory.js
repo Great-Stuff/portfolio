@@ -11,7 +11,7 @@ function normalize(groupedData) {
                 filename,
                 category,
                 album: category,
-                url: `/src/assets/images/${filename}`,
+                url: `/portfolio/images/${filename}`,
                 tags: [],
                 date: null
             })
