@@ -5,7 +5,7 @@ import About from './about'
 import ContentPage from "./contentPage"
 import NotFound from './notFound'
 
-export const routes = [
+export const routes = (
     <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/home" element={<Home />} />
@@ -15,4 +15,4 @@ export const routes = [
             <Route path="*" element={<NotFound />} />
         </Route>
     </Routes>
-]
+)
